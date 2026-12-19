@@ -1,0 +1,115 @@
+table,column,description,rows,filled,fill_rate_pct
+municipalities_screening,area_code,5-digit standard area code (JIS municipality code),1741,1741,100.0
+municipalities_screening,prefecture_code,2-digit prefecture code,1741,1741,100.0
+municipalities_screening,prefecture_name_en,Prefecture name (English),1741,1741,100.0
+municipalities_screening,municipality_name_en,Municipality name (romaji),1741,1741,100.0
+municipalities_screening,municipality_name_ja,Municipality name (Japanese),1741,1741,100.0
+municipalities_screening,population_2025,"Population, 2025 census",1741,1741,100.0
+municipalities_screening,population_2020,"Population, 2020 census (blank where not published on current boundaries)",1741,1740,99.9
+municipalities_screening,population_change_2020_2025_pct,"Population change 2020-2025, percent",1741,1740,99.9
+municipalities_screening,households_2025,"Households, 2025 census",1741,1741,100.0
+municipalities_screening,share_15_64_pct_2025,"Share aged 15-64, percent, 2025 census",1741,1741,100.0
+municipalities_screening,share_65_plus_pct_2025,"Share aged 65+, percent, 2025 census",1741,1741,100.0
+municipalities_screening,foreign_population_2025,"Foreign residents, 2025 census",1741,1740,99.9
+municipalities_screening,foreign_share_pct_2025,"Foreign residents as share of population, percent, 2025",1741,1740,99.9
+municipalities_screening,population_density_per_km2_2025,"Residents per km2, 2025",1741,1741,100.0
+municipalities_screening,vacancy_rate_pct_2023,"Vacant dwellings as share of dwellings, percent, 2023 Housing and Land Survey (municipalities 15,000+ only)",1741,1059,60.8
+municipalities_screening,commercial_land_median_jpy_m2_2026,"Median commercial appraisal-point land price, JPY/m2, 2026 (official survey preferred, else prefectural survey)",1741,1551,89.1
+municipalities_screening,commercial_land_source_2026,official_2026 / prefectural_2026 / blank = no commercial appraisal point,1741,1551,89.1
+municipalities_screening,commercial_land_points_2026,Number of commercial appraisal points behind the median,1741,1551,89.1
+municipalities_screening,establishments_total_2021,"Private establishments, all industries, 2021 Economic Census",1741,1741,100.0
+municipalities_screening,employees_total_2021,"Employees, all industries, 2021 Economic Census",1741,1741,100.0
+municipalities_screening,score_population_momentum,Percentile 0-100 of population change 2020-2025 % across municipalities,1741,1740,99.9
+municipalities_screening,score_market_scale,Percentile 0-100 of population 2025 across municipalities,1741,1741,100.0
+municipalities_screening,score_foreign_presence,Percentile 0-100 of foreign share 2025 across municipalities,1741,1740,99.9
+municipalities_screening,score_land_cost_low,100 minus percentile of commercial land median 2026 (cheaper scores higher),1741,1551,89.1
+municipalities_screening,small_population_flag,"1 if population 2025 < 10,000 (density volatile; interpret with care)",1741,1741,100.0
+municipalities_screening,wholesale_retail_establishments_2021,"Private establishments, Wholesale & retail (JSIC major group), 2021 Economic Census",1741,1740,99.9
+municipalities_screening,wholesale_retail_employees_2021,"Employees, Wholesale & retail, 2021 Economic Census",1741,1740,99.9
+municipalities_screening,wholesale_retail_employees_per_establishment_2021,"Employees per establishment, Wholesale & retail, 2021",1741,1740,99.9
+municipalities_screening,wholesale_retail_density_per_10k_pop2025,"Wholesale & retail establishments 2021 per 10,000 residents (2025 population)",1741,1740,99.9
+municipalities_screening,wholesale_retail_density_per_10k_pop2020,"Wholesale & retail establishments 2021 per 10,000 residents (2020 population)",1741,1740,99.9
+municipalities_screening,wholesale_retail_density_vs_national_ratio,Wholesale & retail density divided by national density (2025 denominator),1741,1740,99.9
+municipalities_screening,wholesale_retail_quadrant_code,"Quadrant for Wholesale & retail: Q1 growing/lower density, Q2 growing/higher, Q3 shrinking/lower, Q4 shrinking/higher",1741,1740,99.9
+municipalities_screening,wholesale_retail_quadrant_label,Quadrant description for Wholesale & retail,1741,1740,99.9
+municipalities_screening,wholesale_retail_score_low_density,100 minus percentile of Wholesale & retail density (thinner counted competition scores higher),1741,1740,99.9
+municipalities_screening,wholesale_retail_score_components_available,Number of score components available (of 5) behind the screening score,1741,1740,99.9
+municipalities_screening,wholesale_retail_screening_score,"Screening score for Wholesale & retail: mean of available component scores, equal weights",1741,1740,99.9
+municipalities_screening,accommodation_food_establishments_2021,"Private establishments, Accommodation & food services (JSIC major group), 2021 Economic Census",1741,1739,99.9
+municipalities_screening,accommodation_food_employees_2021,"Employees, Accommodation & food services, 2021 Economic Census",1741,1739,99.9
+municipalities_screening,accommodation_food_employees_per_establishment_2021,"Employees per establishment, Accommodation & food services, 2021",1741,1739,99.9
+municipalities_screening,accommodation_food_density_per_10k_pop2025,"Accommodation & food services establishments 2021 per 10,000 residents (2025 population)",1741,1739,99.9
+municipalities_screening,accommodation_food_density_per_10k_pop2020,"Accommodation & food services establishments 2021 per 10,000 residents (2020 population)",1741,1738,99.8
+municipalities_screening,accommodation_food_density_vs_national_ratio,Accommodation & food services density divided by national density (2025 denominator),1741,1739,99.9
+municipalities_screening,accommodation_food_quadrant_code,"Quadrant for Accommodation & food services: Q1 growing/lower density, Q2 growing/higher, Q3 shrinking/lower, Q4 shrinking/higher",1741,1738,99.8
+municipalities_screening,accommodation_food_quadrant_label,Quadrant description for Accommodation & food services,1741,1738,99.8
+municipalities_screening,accommodation_food_score_low_density,100 minus percentile of Accommodation & food services density (thinner counted competition scores higher),1741,1739,99.9
+municipalities_screening,accommodation_food_score_components_available,Number of score components available (of 5) behind the screening score,1741,1739,99.9
+municipalities_screening,accommodation_food_screening_score,"Screening score for Accommodation & food services: mean of available component scores, equal weights",1741,1739,99.9
+industry_density_long,area_code,5-digit standard area code (JIS municipality code),29597,29597,100.0
+industry_density_long,prefecture_name_en,Prefecture name (English),29597,29597,100.0
+industry_density_long,municipality_name_en,Municipality name (romaji),29597,29597,100.0
+industry_density_long,municipality_name_ja,Municipality name (Japanese),29597,29597,100.0
+industry_density_long,population_2025,"Population, 2025 census",29597,29597,100.0
+industry_density_long,industry_code,JSIC major-group code used in this pack,29597,29597,100.0
+industry_density_long,industry_name_en,JSIC major group (English),29597,29597,100.0
+industry_density_long,industry_name_ja,JSIC major group (Japanese),29597,29597,100.0
+industry_density_long,establishments_2021,"Private establishments in the industry, 2021 Economic Census (blank = not published)",29597,27346,92.4
+industry_density_long,employees_2021,"Employees in the industry, 2021 Economic Census (blank = not published)",29597,27316,92.3
+industry_density_long,employees_per_establishment_2021,"Employees divided by establishments, 2021",29597,27316,92.3
+industry_density_long,density_per_10k_pop2025,"Establishments 2021 per 10,000 residents (2025 census population)",29597,27346,92.4
+industry_density_long,density_per_10k_pop2020,"Establishments 2021 per 10,000 residents (2020 census population, temporally closer)",29597,27343,92.4
+industry_density_long,national_density_per_10k_pop2025,"National establishments per 10,000 residents (2025) for the industry",29597,29597,100.0
+industry_density_long,density_vs_national_ratio,Municipality density divided by national density (2025 denominator),29597,27346,92.4
+industry_density_long,density_percentile_within_industry,Percentile 0-100 of density among municipalities publishing the industry,29597,27346,92.4
+prefectures_screening,prefecture_code,2-digit prefecture code,47,47,100.0
+prefectures_screening,prefecture_name_en,Prefecture name (English),47,47,100.0
+prefectures_screening,municipalities,Number of municipalities in the prefecture / quadrant,47,47,100.0
+prefectures_screening,growing_municipalities_2020_2025,Municipalities with population change 2020-2025 >= 0%,47,47,100.0
+prefectures_screening,population_2025,"Population, 2025 census",47,47,100.0
+prefectures_screening,population_change_2020_2025_pct,"Population change 2020-2025, percent",47,47,100.0
+prefectures_screening,households_2025,"Households, 2025 census",47,47,100.0
+prefectures_screening,foreign_share_pct_2025,"Foreign residents as share of population, percent, 2025",47,47,100.0
+prefectures_screening,commercial_land_median_jpy_m2_2026,"Median commercial appraisal-point land price, JPY/m2, 2026 (official survey preferred, else prefectural survey)",47,47,100.0
+prefectures_screening,establishments_total_2021,"Private establishments, all industries, 2021 Economic Census",47,47,100.0
+prefectures_screening,score_population_momentum,Percentile 0-100 of population change 2020-2025 % across municipalities,47,47,100.0
+prefectures_screening,score_market_scale,Percentile 0-100 of population 2025 across municipalities,47,47,100.0
+prefectures_screening,score_foreign_presence,Percentile 0-100 of foreign share 2025 across municipalities,47,47,100.0
+prefectures_screening,score_land_cost_low,100 minus percentile of commercial land median 2026 (cheaper scores higher),47,47,100.0
+prefectures_screening,wholesale_retail_establishments_2021,"Private establishments, Wholesale & retail (JSIC major group), 2021 Economic Census",47,47,100.0
+prefectures_screening,wholesale_retail_density_per_10k_pop2025,"Wholesale & retail establishments 2021 per 10,000 residents (2025 population)",47,47,100.0
+prefectures_screening,wholesale_retail_quadrant_code,"Quadrant for Wholesale & retail: Q1 growing/lower density, Q2 growing/higher, Q3 shrinking/lower, Q4 shrinking/higher",47,47,100.0
+prefectures_screening,wholesale_retail_quadrant_label,Quadrant description for Wholesale & retail,47,47,100.0
+prefectures_screening,wholesale_retail_score_low_density,100 minus percentile of Wholesale & retail density (thinner counted competition scores higher),47,47,100.0
+prefectures_screening,wholesale_retail_screening_score,"Screening score for Wholesale & retail: mean of available component scores, equal weights",47,47,100.0
+prefectures_screening,accommodation_food_establishments_2021,"Private establishments, Accommodation & food services (JSIC major group), 2021 Economic Census",47,47,100.0
+prefectures_screening,accommodation_food_density_per_10k_pop2025,"Accommodation & food services establishments 2021 per 10,000 residents (2025 population)",47,47,100.0
+prefectures_screening,accommodation_food_quadrant_code,"Quadrant for Accommodation & food services: Q1 growing/lower density, Q2 growing/higher, Q3 shrinking/lower, Q4 shrinking/higher",47,47,100.0
+prefectures_screening,accommodation_food_quadrant_label,Quadrant description for Accommodation & food services,47,47,100.0
+prefectures_screening,accommodation_food_score_low_density,100 minus percentile of Accommodation & food services density (thinner counted competition scores higher),47,47,100.0
+prefectures_screening,accommodation_food_screening_score,"Screening score for Accommodation & food services: mean of available component scores, equal weights",47,47,100.0
+quadrant_summary,industry_code,JSIC major-group code used in this pack,8,8,100.0
+quadrant_summary,industry_name_en,JSIC major group (English),8,8,100.0
+quadrant_summary,quadrant_code,"Q1 growing/lower density, Q2 growing/higher, Q3 shrinking/lower, Q4 shrinking/higher (density vs national)",8,8,100.0
+quadrant_summary,quadrant_label,Quadrant description,8,8,100.0
+quadrant_summary,municipalities,Number of municipalities in the prefecture / quadrant,8,8,100.0
+quadrant_summary,population_2025,"Population, 2025 census",8,8,100.0
+quadrant_summary,share_of_national_population_pct,"Quadrant population as share of national population, percent",8,8,100.0
+quadrant_summary,median_density_per_10k_pop2025,Median municipality density within the quadrant,8,8,100.0
+quadrant_summary,median_population_change_2020_2025_pct,"Median municipality population change within the quadrant, percent",8,8,100.0
+quadrant_summary,national_density_threshold_per_10k,National density used as the quadrant threshold,8,8,100.0
+shortlists,shortlist,Shortlist definition (see report section 4),200,200,100.0
+shortlists,industry_code,JSIC major-group code used in this pack,200,200,100.0
+shortlists,industry_name_en,JSIC major group (English),200,200,100.0
+shortlists,rank,Rank within the shortlist,200,200,100.0
+shortlists,area_code,5-digit standard area code (JIS municipality code),200,200,100.0
+shortlists,prefecture_name_en,Prefecture name (English),200,200,100.0
+shortlists,municipality_name_en,Municipality name (romaji),200,200,100.0
+shortlists,municipality_name_ja,Municipality name (Japanese),200,200,100.0
+shortlists,population_2025,"Population, 2025 census",200,200,100.0
+shortlists,population_change_2020_2025_pct,"Population change 2020-2025, percent",200,200,100.0
+shortlists,density_per_10k_pop2025,"Establishments 2021 per 10,000 residents (2025 census population)",200,200,100.0
+shortlists,quadrant_code,"Q1 growing/lower density, Q2 growing/higher, Q3 shrinking/lower, Q4 shrinking/higher (density vs national)",200,200,100.0
+shortlists,screening_score,Mean of available component scores (equal weights); see report section 6,200,200,100.0
+shortlists,foreign_share_pct_2025,"Foreign residents as share of population, percent, 2025",200,200,100.0
+shortlists,commercial_land_median_jpy_m2_2026,"Median commercial appraisal-point land price, JPY/m2, 2026 (official survey preferred, else prefectural survey)",200,189,94.5
